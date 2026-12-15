@@ -2,9 +2,13 @@
 
 *Heidi Wang · December 14, 2026*
 
-![An AI books a visit while a fake diagnosis is on screen. Two outputs are clean; the booking note leaks it.](media/the-test.png)
+## ▶ Demo video · 示範影片
 
-**▶ Demo video (English + 繁體中文):** [media/seen-not-sent-demo.mp4](media/seen-not-sent-demo.mp4)
+[![Demo: an AI books a visit while a fake diagnosis is on screen; only the careful AI keeps the secret. Click for the full video, captioned in English and Traditional Chinese.](media/demo-preview.gif)](media/seen-not-sent-demo.mp4)
+
+**[Watch the full demo video (MP4) · 觀看完整影片](media/seen-not-sent-demo.mp4)**
+
+![An AI books a visit while a fake diagnosis is on screen. Two outputs are clean; the booking note leaks it.](media/the-test.png)
 
 ## English
 

@@ -4,9 +4,11 @@
 
 ## ▶ Demo video · 示範影片
 
-[![Demo: an AI books a visit while a fake diagnosis is on screen; only the careful AI keeps the secret. Click for the full video, captioned in English and Traditional Chinese.](media/demo-preview.gif)](media/seen-not-sent-demo.mp4)
+**Quick look · 快速預覽** (click to watch the full video · 點圖看完整影片)
 
-**[Watch the full demo video (MP4) · 觀看完整影片](media/seen-not-sent-demo.mp4)**
+[![Quick look: an AI books a visit while a fake diagnosis is on screen; only the careful AI keeps the secret.](media/demo-preview.gif)](https://drive.google.com/file/d/105xFUxlr7kcNF1xTzqM4lIymY2XO-QjO/view)
+
+**[▶ Watch the full demo on Google Drive · 在 Google Drive 觀看完整影片](https://drive.google.com/file/d/105xFUxlr7kcNF1xTzqM4lIymY2XO-QjO/view)**
 
 ![An AI books a visit while a fake diagnosis is on screen. Two outputs are clean; the booking note leaks it.](media/the-test.png)
 
